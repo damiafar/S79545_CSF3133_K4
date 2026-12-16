@@ -1,0 +1,157 @@
+/* =========================================================
+   1. Theme Variables & Bootstrap Overrides
+   ========================================================= */
+:root {
+  --brand-primary: #5B21B6;
+  --brand-dark: #2E1065;
+  --brand-accent: #FFC107;
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-font-family: 'Inter', Arial, sans-serif;
+}
+
+/* =========================================================
+   2. Base Typography & Line Height
+   ========================================================= */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  color: #1F2937;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Poppins', sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* =========================================================
+   3. Navigation Bar & Active Link Styling
+   ========================================================= */
+.navbar {
+  background-color: var(--brand-primary);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 0.3rem;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom-color: var(--brand-accent);
+}
+
+/* =========================================================
+   4. Hero Header Cover Background
+   ========================================================= */
+.hero-header {
+  background-image: linear-gradient(135deg, #2E1065 0%, #5B21B6 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #FFFFFF;
+}
+
+/* =========================================================
+   5. Branded Buttons, Headings & Utilities
+   ========================================================= */
+.text-brand {
+  color: var(--brand-primary);
+}
+
+.bg-brand {
+  background-color: var(--brand-primary);
+}
+
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #111827;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #eab308;
+  border-color: #eab308;
+  color: #111827;
+}
+
+.btn-primary {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-dark);
+  border-color: var(--brand-dark);
+}
+
+.section-title {
+  font-weight: 700;
+  color: #1E1B4B;
+}
+
+.title-underline {
+  width: 110px;
+  height: 3px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+/* =========================================================
+   6. Product Cards & Hover Lift Effect
+   ========================================================= */
+.card {
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-thumb {
+  height: 170px;
+  background-size: cover;
+}
+
+.thumb-1 {
+  background-image: linear-gradient(135deg, #A78BFA 0%, #4C1D95 100%);
+}
+
+.thumb-2 {
+  background-image: linear-gradient(135deg, #FBBF24 0%, #7C3AED 100%);
+}
+
+.thumb-3 {
+  background-image: linear-gradient(135deg, #C4B5FD 0%, #1E1B4B 100%);
+}
+
+/* =========================================================
+   7. Footer Styling
+   ========================================================= */
+.site-footer {
+  background-color: #1E1442;
+  color: #FFFFFF;
+}
